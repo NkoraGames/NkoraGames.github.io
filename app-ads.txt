@@ -1,2 +1,1 @@
-# Diese Zeile ersetzen, sobald dein AdMob-Konto existiert (AdMob → Apps → app-ads.txt → Zeile kopieren):
-# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+google.com, pub-1421870164710246, DIRECT, f08c47fec0942fa0
